@@ -70,7 +70,7 @@ Demo account: tutorhub.demo@example.com / Demo12345
 - Fix: The app now checks whether the reminder is still pending and removes the ID if not.
 
 ## Preview build
-https://expo.dev/accounts/juvelynvi/projects/tutorhub/builds/c9b4c42f-3167-4747-81db-5aafe222179b
+https://expo.dev/accounts/juvelynvi/projects/tutorhub/builds/8528c7ef-46bf-4a96-b641-73dfa2d56ca0
 
 ## Author
 Juvelyn Virtudes, IT3R2
