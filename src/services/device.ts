@@ -78,3 +78,8 @@ export async function scheduleReminder(
 export async function cancelReminder(id: string): Promise<void> {
   await Notifications.cancelScheduledNotificationAsync(id);
 }
+
+export async function isReminderPending(id: string): Promise<boolean> {
+  const all = await Notifications.getAllScheduledNotificationsAsync();
+  return all.some((n) => n.identifier === id);
+}

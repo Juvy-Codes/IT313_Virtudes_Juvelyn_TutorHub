@@ -1,8 +1,8 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Alert, Linking } from 'react-native';
 import { cancelBooking, markCheckedIn } from '@/services/bookingsApi';
-import { cancelReminder, readPosition, scheduleReminder } from '@/services/device';
+import { cancelReminder, isReminderPending, readPosition, scheduleReminder } from '@/services/device';
 import { useReminderStore } from '@/store/useReminderStore';
 import type { Booking, TutorSession } from '@/types/tutoring';
 import { CHECK_IN_RADIUS_M, distanceM } from '@/utils/distance';
@@ -27,6 +27,18 @@ export function useBookingActions(booking: Booking | undefined, session: TutorSe
   const saveReminder = useReminderStore((s) => s.save);
   const removeReminder = useReminderStore((s) => s.remove);
   const refresh = () => client.invalidateQueries({ queryKey: ['bookings'] });
+
+  // Forget the reminder after it has already rung.
+  useEffect(() => {
+    if (!booking || !reminderId) return;
+    const timer = setInterval(async () => {
+      if (!(await isReminderPending(reminderId))) {
+        removeReminder(booking.id);
+        setMessage('');
+      }
+    }, 2000);
+    return () => clearInterval(timer);
+  }, [booking, reminderId, removeReminder]);
 
   const checkIn = useMutation({
     mutationFn: async () => {
