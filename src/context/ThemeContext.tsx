@@ -36,3 +36,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     </ThemeContext.Provider>
   );
 }
+
+export function useTheme() {
+  return useContext(ThemeContext);
+}
