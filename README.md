@@ -3,7 +3,11 @@
 TutorHub is a campus app where students find, book and check in to peer tutoring sessions.
 
 ## Screenshots
-Add at least four: Login, Sessions, Book Session (with the conflict warning), My Bookings, Profile.
+<img src="screenshots/login.png" width="200">
+<img src="screenshots/sessions.png" width="200">
+<img src="screenshots/booking.png" width="200">
+<img src="screenshots/mybookings.png" width="200">
+<img src="screenshots/profile.png" width="200">
 
 ## Features
 - Register, log in and log out
@@ -67,7 +71,7 @@ Write one real problem you had.
 - Fix:
 
 ## Preview build
-(paste your EAS build link)
+https://expo.dev/accounts/juvelynvi/projects/tutorhub/builds/9ca2ca95-8a67-4def-a3fc-9e70547e4c28
 
 ## Author
 Juvelyn Virtudes, IT3R2
