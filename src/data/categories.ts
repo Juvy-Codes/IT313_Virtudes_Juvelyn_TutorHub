@@ -1,3 +1,5 @@
 import type { Category } from '@/types/tutoring';
 
-export const CATEGORIES: Category[] = ['Programming', 'Math', 'Science', 'Languages', 'Business'];
+export const CATEGORIES: (Category | 'All')[] = [
+  'All', 'Programming', 'Math', 'Science', 'Languages', 'Business',
+];

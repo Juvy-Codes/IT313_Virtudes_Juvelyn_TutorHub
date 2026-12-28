@@ -3,11 +3,11 @@
 TutorHub is a campus app where students find, book and check in to peer tutoring sessions.
 
 ## Screenshots
-<img src="screenshots/login.png" width="200">
-<img src="screenshots/sessions.png" width="200">
-<img src="screenshots/booking.png" width="200">
-<img src="screenshots/mybookings.png" width="200">
-<img src="screenshots/profile.png" width="200">
+<img src="screenshots/login.jpg" width="200">
+<img src="screenshots/sessions.jpg" width="200">
+<img src="screenshots/booking.jpg" width="200">
+<img src="screenshots/mybookings.jpg" width="200">
+<img src="screenshots/profile.jpg" width="200">
 
 ## Features
 - Register, log in and log out
