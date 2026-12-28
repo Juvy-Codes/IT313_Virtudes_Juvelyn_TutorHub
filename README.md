@@ -56,22 +56,21 @@ Touching times (13:00-14:30 and 14:30-16:00) do not conflict.
 1. `npm install`
 2. Copy `.env.example` to `.env` and fill in the two values
 3. Run `supabase/schema.sql` in the Supabase SQL editor
-4. `npx expo start or npx expo start --tunnel`
+4. npx expo start (or npx expo start --tunnel)
 
-Demo account: (write a test email and password made only for this app)
+Demo account: tutorhub.demo@example.com / Demo12345
 
 ## Tests
 `npm test` and `npx tsc --noEmit`
 
 ## Debugging story
-Write one real problem you had.
-- Reproduce:
-- Locate:
-- Explain:
-- Fix:
+- Reproduce: Tapped Remind me; after the notification rang, the button still said Cancel reminder.
+- Locate: `useBookingActions.ts` saved the reminder ID but never removed it after it rang.
+- Explain: The button only checked whether an ID was saved.
+- Fix: The app now checks whether the reminder is still pending and removes the ID if not.
 
 ## Preview build
-https://expo.dev/accounts/juvelynvi/projects/tutorhub/builds/9ca2ca95-8a67-4def-a3fc-9e70547e4c28
+https://expo.dev/accounts/juvelynvi/projects/tutorhub/builds/c9b4c42f-3167-4747-81db-5aafe222179b
 
 ## Author
 Juvelyn Virtudes, IT3R2
